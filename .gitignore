@@ -1,0 +1,35 @@
+HELP.md
+
+### IDE FILES ###
+*.swp
+*.swo
+Session.vim
+.cproject
+.idea
+*.iml
+.vscode
+.vscode/
+.project
+.favorites.json
+.settings/
+.vs/
+.pytest_cache
+
+### Project ###
+__pycache__
+**.log
+dist
+build
+.venv
+.env
+
+### ANY ###
+/configs/config.json
+**.exe
+/dist
+/build
+logs
+log
+/docs/ai
+/config
+.env
